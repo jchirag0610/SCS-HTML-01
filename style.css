@@ -1,0 +1,108 @@
+@font-face {
+    font-family: poppins;
+    src: url('./assets/fonts/Poppins-Regular.ttf');
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    font-family: 'poppins';
+    background-color: #F5F9FA;
+}
+
+
+
+.header {
+    background-color: #1A2434;
+    color: #FFFFFF;
+    padding: 50px 0;
+    text-align: center;
+}
+
+h1 {
+    color: #fff;
+}
+
+h4 {
+    color: #C1CBD7;
+    font-style: italic;
+    margin-top: 20px;
+    font-weight: 100;
+}
+
+h2 {
+    color: #010101;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+h5 {
+    font-weight: lighter;
+}
+
+h3 {
+    padding: 0 200px;
+    background-color: #fff;
+    padding: 10px 0px;
+    margin: 10px 50px;
+    font-weight: lighter;
+}
+
+p {
+    padding: 0 50px;
+    font-style: italic;
+    background-color: #fff;
+    padding: 10px 0px;
+    margin: 10px 50px;
+}
+.common {
+    margin: 20px 70px;
+    padding: 50px 0;
+    text-align: center;
+    color: #010101;
+}
+.skills h3{
+    font-weight: bold;
+}
+
+.projects h3{
+    font-style: italic;
+}
+
+.about_me {
+    background-color: #ffffff;
+    color: #1A2434;
+}
+
+.education {
+    background-color: #DAF0FF;
+}
+
+.skills {
+    background-color: #EDE1B2;
+}
+
+.projects {
+    background-color: #EBE6FE;
+}
+
+.contacts {
+    background-color: #D7FCE3;
+}
+
+.footer {
+    background-color: #1A2434;
+    color: #FFFFFF;
+    padding: 20px 0;
+    text-align: center;
+}
+
